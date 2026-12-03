@@ -37,6 +37,7 @@ Sites that track campaigns across clipping platforms.
 
 Tools that cut long videos into short clips automatically.
 
+- [Clipping AI](https://clippingai.org/) - Finds segments in interviews and podcasts and lets editors adjust word-level cuts and export captioned vertical clips.
 - [Klap](https://klap.app) - Turns long videos, podcasts and webinars into TikToks, Reels and Shorts with captions and reframing.
 - [OpusClip](https://www.opus.pro) - Turns long videos into short clips and publishes them to social platforms.
 - [Submagic](https://www.submagic.co) - AI captions, b-roll and edits for short-form videos.
