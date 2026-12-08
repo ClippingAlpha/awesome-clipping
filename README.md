@@ -25,6 +25,7 @@ Marketplaces where brands and creators post paid campaigns and clippers join the
 - [Evangelist](https://evangelist.so) - Clipping and UGC platform for media buyers, run by the same team as ClippingAlpha.
 - [Promote.fun](https://www.promote.fun) - Creators post content and get paid for performance.
 - [Vyro](https://vyro.com) - Clipping platform where creators get paid per view to post for creators and brands.
+- [WANT2VIEW](https://want2view.com/) - Short-video distribution network where clippers, editors and UGC creators publish brand Shorts on their own channels and are paid for verified views.
 
 ## Campaign finders and analytics
 
