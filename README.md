@@ -23,6 +23,7 @@ Marketplaces where brands and creators post paid campaigns and clippers join the
 - [Clipster](https://www.clipster.com) - Campaign platform for brands and music, with tracking and automatic creator payouts.
 - [Content Rewards](https://contentrewards.com) - Clipping and UGC campaign platform where brands pay creators per 1,000 views, also on [Whop](https://whop.com/discover/content-rewards/).
 - [Evangelist](https://evangelist.so) - Clipping and UGC platform for media buyers, run by the same team as ClippingAlpha.
+- [Interclip](https://interclip.ai/c) - Marketplace where brands publish clipping briefs and creators submit published videos for review.
 - [Promote.fun](https://www.promote.fun) - Creators post content and get paid for performance.
 - [Vyro](https://vyro.com) - Clipping platform where creators get paid per view to post for creators and brands.
 
